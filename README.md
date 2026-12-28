@@ -134,3 +134,6 @@ Finally:
     ```
     docker run -p 8000:8000 captainfedora/concert:v1
     ```
+## Band website
+
+Django app with songs, photos, concerts and user login.
